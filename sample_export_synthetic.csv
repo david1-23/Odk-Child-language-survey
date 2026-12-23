@@ -1,0 +1,21 @@
+start_time,end_time,interview_date,device_id,enum_id,county,school_code,survey_round,child_uid,consent_given,decline_reason,child_age_months,child_sex,primary_home_lang,q1_syllable_blend,q2_vocab_match,q3_receptive_cmd,q4_expressive_phrase,q5_eng_vocab,total_score,risk_flag,referral_note_issued,enum_notes
+2026-11-10T11:00:00,2026-11-10T11:14:00,2026-11-10,collect:android-102,EN03,kilifi,SCH101,baseline,CH-001,1,,83,male,other_kenyan,1,0,1,1,0,3,MONITOR,,Quiet classroom
+2026-11-10T13:00:00,2026-11-10T13:13:00,2026-11-10,collect:android-100,EN02,kilifi,SCH101,baseline,CH-002,1,,72,female,other_kenyan,0,1,1,0,1,3,MONITOR,,Quiet classroom
+2026-11-10T15:00:00,2026-11-10T15:18:00,2026-11-10,collect:android-102,EN03,kilifi,SCH104,baseline,CH-003,1,,50,female,other_kenyan,1,0,1,0,0,2,HIGH_RISK_REFERRAL,1,Quiet classroom
+2026-11-10T17:00:00,2026-11-10T17:14:00,2026-11-10,collect:android-100,EN02,nairobi,SCH102,baseline,CH-004,1,,67,male,other_kenyan,0,0,1,1,1,3,MONITOR,,Quiet classroom
+2026-11-10T19:00:00,2026-11-10T19:14:00,2026-11-10,collect:android-103,EN02,kilifi,SCH102,baseline,CH-005,1,,51,male,kiswahili,1,1,0,1,0,3,MONITOR,,Quiet classroom
+2026-11-10T21:00:00,2026-11-10T21:09:00,2026-11-10,collect:android-101,EN02,kilifi,SCH102,baseline,CH-006,0,privacy,,,,,,,,,,NO_CONSENT,,Guardian declined politely
+2026-11-10T23:00:00,2026-11-10T23:11:00,2026-11-10,collect:android-104,EN01,kilifi,SCH103,baseline,CH-007,1,,71,male,kiswahili,1,1,0,0,0,2,HIGH_RISK_REFERRAL,1,Quiet classroom
+2026-11-11T01:00:00,2026-11-11T01:16:00,2026-11-11,collect:android-102,EN03,nairobi,SCH104,baseline,CH-008,1,,82,female,kiswahili,1,0,0,1,0,2,HIGH_RISK_REFERRAL,1,Quiet classroom
+2026-11-11T03:00:00,2026-11-11T03:18:00,2026-11-11,collect:android-101,EN01,kilifi,SCH103,baseline,CH-009,1,,70,male,kiswahili,0,1,0,1,1,3,MONITOR,,Quiet classroom
+2026-11-11T05:00:00,2026-11-11T05:10:00,2026-11-11,collect:android-102,EN01,nairobi,SCH102,baseline,CH-010,1,,61,female,other_kenyan,1,1,1,1,1,5,ON_TRACK,,Quiet classroom
+2026-11-11T07:00:00,2026-11-11T07:16:00,2026-11-11,collect:android-100,EN01,kilifi,SCH104,baseline,CH-011,1,,77,female,other_kenyan,1,0,1,0,1,3,MONITOR,,Quiet classroom
+2026-11-11T09:00:00,2026-11-11T09:14:00,2026-11-11,collect:android-103,EN02,kilifi,SCH101,baseline,CH-012,1,,53,male,english,1,1,0,0,0,2,HIGH_RISK_REFERRAL,1,Quiet classroom
+2026-11-11T11:00:00,2026-11-11T11:18:00,2026-11-11,collect:android-102,EN02,nairobi,SCH104,baseline,CH-013,1,,60,female,other_kenyan,1,0,1,1,0,3,MONITOR,,Quiet classroom
+2026-11-11T13:00:00,2026-11-11T13:14:00,2026-11-11,collect:android-102,EN02,kilifi,SCH104,baseline,CH-014,1,,71,female,kiswahili,0,1,1,1,0,3,MONITOR,,Quiet classroom
+2026-11-11T15:00:00,2026-11-11T15:08:00,2026-11-11,collect:android-101,EN02,nairobi,SCH102,baseline,CH-015,0,privacy,,,,,,,,,,NO_CONSENT,,Guardian declined politely
+2026-11-11T17:00:00,2026-11-11T17:10:00,2026-11-11,collect:android-104,EN01,nairobi,SCH103,baseline,CH-016,1,,49,female,english,1,1,0,1,1,4,ON_TRACK,,Quiet classroom
+2026-11-11T19:00:00,2026-11-11T19:13:00,2026-11-11,collect:android-104,EN02,kilifi,SCH102,baseline,CH-017,1,,58,female,kiswahili,0,1,1,0,1,3,MONITOR,,Quiet classroom
+2026-11-11T21:00:00,2026-11-11T21:16:00,2026-11-11,collect:android-102,EN02,nairobi,SCH103,baseline,CH-018,1,,66,male,other_kenyan,1,0,0,1,1,3,MONITOR,,Quiet classroom
+2026-11-11T23:00:00,2026-11-11T23:11:00,2026-11-11,collect:android-100,EN01,kilifi,SCH103,baseline,CH-019,1,,78,male,english,1,1,1,1,1,5,ON_TRACK,,Quiet classroom
+2026-11-12T01:00:00,2026-11-12T01:10:00,2026-11-12,collect:android-100,EN02,kilifi,SCH101,baseline,CH-020,1,,79,female,other_kenyan,0,0,1,1,0,2,HIGH_RISK_REFERRAL,1,Quiet classroom
